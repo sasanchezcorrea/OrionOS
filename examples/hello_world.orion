@@ -1,0 +1,86 @@
+// Orion Language - Hello World Example
+// This demonstrates basic Orion language syntax
+
+use std::io;
+
+fn main() {
+    println!("Hello, Orion OS!");
+    
+    // Demonstrate ownership
+    let message = String::from("Welcome to Orion OS - faster than C++ and Rust!");
+    print_message(&message);
+    
+    // Demonstrate memory safety
+    let numbers = vec![1, 2, 3, 4, 5];
+    let sum = calculate_sum(&numbers);
+    println!("Sum of numbers: {}", sum);
+    
+    // Demonstrate error handling
+    match divide(10.0, 2.0) {
+        Ok(result) => println!("10.0 / 2.0 = {}", result),
+        Err(e) => println!("Error: {}", e),
+    }
+    
+    // Demonstrate concurrency (when async support is added)
+    // run_concurrent_example().await;
+}
+
+fn print_message(msg: &str) {
+    println!("Message: {}", msg);
+}
+
+fn calculate_sum(numbers: &[i32]) -> i32 {
+    let mut sum = 0;
+    for &num in numbers {
+        sum += num;
+    }
+    sum
+}
+
+fn divide(a: f64, b: f64) -> Result<f64, &'static str> {
+    if b == 0.0 {
+        Err("Division by zero")
+    } else {
+        Ok(a / b)
+    }
+}
+
+// Example of a trait (interface)
+trait Display {
+    fn display(&self) -> String;
+}
+
+// Example struct
+struct Point {
+    x: f64,
+    y: f64,
+}
+
+impl Display for Point {
+    fn display(&self) -> String {
+        format!("Point({}, {})", self.x, self.y)
+    }
+}
+
+// Example of generic function
+fn max<T: PartialOrd>(a: T, b: T) -> T {
+    if a > b { a } else { b }
+}
+
+// Future async example
+/*
+async fn run_concurrent_example() {
+    let task1 = async {
+        println!("Task 1 running");
+        42
+    };
+    
+    let task2 = async {
+        println!("Task 2 running");
+        "Hello from task 2"
+    };
+    
+    let (result1, result2) = futures::join!(task1, task2);
+    println!("Results: {} and {}", result1, result2);
+}
+*/

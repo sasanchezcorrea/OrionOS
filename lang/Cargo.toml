@@ -1,0 +1,82 @@
+[package]
+name = "orion-compiler"
+version = "0.1.0"
+edition = "2021"
+authors = ["Orion OS Team"]
+description = "Orion systems programming language compiler"
+license = "MIT"
+
+[dependencies]
+# LLVM bindings (optional for different backends)
+llvm-sys = { version = "170", optional = true }
+inkwell = { version = "0.4", features = ["llvm17-0"], optional = true }
+
+# Cranelift backend
+cranelift = "0.108"
+cranelift-module = "0.108"
+cranelift-object = "0.108"
+cranelift-jit = "0.108"
+cranelift-native = "0.108"
+cranelift-codegen = "0.108"
+target-lexicon = "0.12"
+
+# Parsing and lexing
+nom = "7.1"
+logos = "0.13"
+
+# Error handling and utilities
+anyhow = "1.0"
+thiserror = "1.0"
+clap = { version = "4.0", features = ["derive"] }
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Parallel processing
+rayon = "1.7"
+
+# Memory management
+bumpalo = "3.14"
+
+# String interning
+string-interner = "0.17"
+
+# Diagnostics
+codespan-reporting = "0.11"
+ariadne = "0.3"
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+tempfile = "3.8"
+
+[features]
+default = ["cranelift-backend"]
+llvm-backend = ["dep:llvm-sys", "dep:inkwell"]
+cranelift-backend = []
+
+[[bench]]
+name = "parser_bench"
+harness = false
+
+[[bench]]
+name = "codegen_bench"
+harness = false
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[profile.dev]
+debug = true
+opt-level = 0
+
+[lib]
+name = "orion_compiler"
+path = "src/lib.rs"
+
+[[bin]]
+name = "orion-compiler"
+path = "src/main.rs"

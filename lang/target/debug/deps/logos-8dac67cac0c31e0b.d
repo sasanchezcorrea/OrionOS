@@ -1,0 +1,10 @@
+/Users/santiagosanchezcorrea/santi_project/orion_os/lang/target/debug/deps/liblogos-8dac67cac0c31e0b.rmeta: /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/lib.rs /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/lexer.rs /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/source.rs /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/internal.rs
+
+/Users/santiagosanchezcorrea/santi_project/orion_os/lang/target/debug/deps/liblogos-8dac67cac0c31e0b.rlib: /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/lib.rs /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/lexer.rs /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/source.rs /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/internal.rs
+
+/Users/santiagosanchezcorrea/santi_project/orion_os/lang/target/debug/deps/logos-8dac67cac0c31e0b.d: /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/lib.rs /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/lexer.rs /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/source.rs /Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/internal.rs
+
+/Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/lib.rs:
+/Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/lexer.rs:
+/Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/source.rs:
+/Users/santiagosanchezcorrea/.cargo/registry/src/index.crates.io-6f17d22bba15001f/logos-0.13.0/src/internal.rs:
